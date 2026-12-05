@@ -5,6 +5,12 @@
 
 ---
 
+# GitHub Wrap
+
+<img width="1440" height="1080" alt="image" src="https://github.com/user-attachments/assets/8c55350e-aea7-42e2-8dff-6b2fc567a527" />
+
+---
+
 ## 💻 Tech Stack:
 
 ### Languages
